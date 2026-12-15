@@ -5,7 +5,7 @@ TC-Link WCX is a lightweight WCX plugin for Total Commander that turns `.tnk` fi
 Instead of launching another Total Commander instance or relying on an external helper executable, it sends a directory-change request directly to the running Total Commander window.
 
 **Features:**
-- Extremely small footprint - I've never seen a Total Commander plugin this small! (64-bit binary, 8.5 KB).
+- Extremely small footprint - I've never seen a Total Commander plugin this small!.
 - Native WCX plugin.
 - `.tnk` configuration files.
 - Configurable target path.
