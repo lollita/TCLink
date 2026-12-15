@@ -1,4 +1,4 @@
-**TC-Link WCX – Total Commander Plugin**
+**TC-Link WCX - Total Commander Plugin**
 
 TC-Link WCX is a lightweight WCX plugin for Total Commander that turns `.tnk` files into folder shortcuts.
 
@@ -11,7 +11,7 @@ Instead of launching another Total Commander instance or relying on an external 
 - Left or right panel selection.
 - Optional opening in a new tab.
 - No external helper process.
-- Extremely small footprint – I've never seen a Total Commander plugin this small!
+- Extremely small footprint - I've never seen a Total Commander plugin this small!
 
 **Optional temporary-file handling**
 
